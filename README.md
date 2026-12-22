@@ -1,10 +1,10 @@
+![Anti-Slop Blender cover: the production pipeline that ends AI slop](assets/cover.png)
+
 # Anti-Slop Blender
 
 A Claude Code skill for Blender 5.x scenes that hold up on a second look.
 
-![The words ANTI SLOP in thick charcoal letters on a plain white background, with a brushed steel ring as the letter O, a red ball and a small black cube](assets/hero.png)
-
-*Modelled, shaded, lit and rendered from one Python script: [`examples/hero.py`](examples/hero.py).*
+*Cover artwork. The skill runs inside Claude Code and has no separate app.*
 
 ## Why
 
@@ -109,12 +109,12 @@ skill/agents/                 The image-only reviewer
 skill/scripts/antislop.py     Materials, grounding, wheels, lights, cameras, previews
 skill/scripts/*.mjs           Removed-API checker and video exporter
 skill/templates/              Shot list
-examples/hero.py              The scene shown above
+examples/hero.py              ANTI SLOP title scene on plain white
 ```
 
 ## Render the example
 
-From a copy of this repository:
+The example builds and renders 3D lettering on a white background. From a copy of this repository:
 
 ```bash
 blender -b --factory-startup --python-exit-code 1 -P examples/hero.py -- --out renders/hero.png

@@ -1,6 +1,6 @@
 """ANTI SLOP lettering on a plain white background, built entirely from code.
 
-blender -b --factory-startup --python-exit-code 1 -P examples/hero.py -- --out assets/hero.png
+blender -b --factory-startup --python-exit-code 1 -P examples/hero.py -- --out renders/hero.png
 Add --previews renders/previews to render the seven review stills instead.
 """
 import argparse
