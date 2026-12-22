@@ -1,0 +1,18 @@
+{
+  "project": "untitled",
+  "output": { "width": 1920, "height": 1080, "fps": 24, "format": "video" },
+  "palette": ["#121316", "#B8BCC2", "#A3141A"],
+  "shots": [
+    {
+      "id": "shot_010",
+      "subject": "Road-car wheel standing upright on wet asphalt",
+      "dimensions_m": [0.23, 0.66, 0.66],
+      "frames": [1, 96],
+      "camera": { "lens_mm": 85, "fstop": 4.0, "height_m": 0.35, "move": "slow push", "easing": "ease in and out" },
+      "light": { "key": "soft source, front left, 5000 K", "rim": "narrow strip, behind right, 3200 K", "environment": "dim blue night sky" },
+      "motion": [{ "part": "PIVOT_Wheel", "type": "roll", "distance_m": 0.6 }],
+      "must_not": ["floating contact", "plastic-looking metal", "clipped highlights"],
+      "assumptions": []
+    }
+  ]
+}

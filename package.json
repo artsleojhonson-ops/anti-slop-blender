@@ -1,0 +1,33 @@
+{
+  "name": "anti-slop-blender",
+  "version": "1.0.0",
+  "description": "A Claude Code skill for building, shading, lighting and reviewing Blender 5.x scenes that do not look machine-made.",
+  "type": "module",
+  "bin": {
+    "anti-slop-blender": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "skill"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "blender",
+    "bpy",
+    "claude-code",
+    "skill",
+    "3d",
+    "rendering",
+    "prompting"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artsleojhonson-ops/anti-slop-blender.git"
+  }
+}
